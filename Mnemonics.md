@@ -1,1 +1,1 @@
-To negate a predicate register, either ! or ~ can be used. 
+Negation of predicates: Use ! or ~
