@@ -10,3 +10,6 @@ For instructions that have long immediate versions, you can suffix l to the end 
 
 ### Bundling 
 To bundle two instructions together, to be executed in parallel, they have to be written on the same line, seperated by two vertical lines "||".
+
+### Predicating
+A predicate register can be added in front of a bundle (containing one or two instructions) to decide whether that bundle should be executed or not. This is done by "(pd)", and can be negated e.g. (!p1).
