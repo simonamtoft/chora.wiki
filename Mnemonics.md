@@ -1,1 +1,9 @@
+Small explanation of some mnemonics of instructions in Chora.
+
+### Negation
 Negation of predicates: Use ! or ~
+
+### Suffixes
+For instructions that have immediate versions, you can suffix i to the end of it. (Note: For the compare instructions, this i is appended a bit differently. E.g. for cmpneq, the immediate version is cmpineq).
+
+For instructions that have long immediate versions, you can suffix l to the end of it. 
