@@ -1,5 +1,10 @@
 Table of instruction example of all Binary Arithmetics instructions. 
 
+| __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
+
 /***
 \begin{table}[]
     \begin{tabular}{p{2.2cm}p{4cm}p{7.3cm}}
