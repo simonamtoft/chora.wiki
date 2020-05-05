@@ -1,1 +1,4 @@
-Table showcasing an example of each Control Flow instruction.
+Table showcasing an example of each Compare instruction.
+
+| __Example__ | __Explanation__ |
+|-------------|-----------------|
