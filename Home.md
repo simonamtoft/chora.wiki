@@ -6,10 +6,10 @@ Content
 
 Examples of Instructions
 * [Binary Arithmetics](https://github.com/Simonipsum/chora/wiki/Binary-Arithmetics)
-* [Compare]()
-* [Control Flow]()
-* [Load Typed]()
-* [Multiply]()
-* [Predicate]()
-* [Stack Control]()
-* [Store Typed]()
+* [Compare](https://github.com/Simonipsum/chora/wiki/Compare)
+* [Control Flow](https://github.com/Simonipsum/chora/wiki/Control-Flow)
+* [Load Typed](https://github.com/Simonipsum/chora/wiki/Load-Typed)
+* [Multiply](https://github.com/Simonipsum/chora/wiki/Multiply)
+* [Predicate](https://github.com/Simonipsum/chora/wiki/Predicate)
+* [Stack Control](https://github.com/Simonipsum/chora/wiki/Stack-Control)
+* [Store Typed](https://github.com/Simonipsum/chora/wiki/Store-Typed)
