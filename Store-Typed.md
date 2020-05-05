@@ -13,3 +13,6 @@ Table showcasing an example of each Store Typed instruction.
 | swc                   | |
 | swl                   | |
 | swm                   | |
+| sws                   | |
+
+Note: Since only there is one memory (the global memory gm), all stores will work on the global memory, and thus all the byte stores (sbc, sbl, sbm, sbs) are the same, all the half-word stores (shc, shl, shm, shs) are the same and all the word stores (swc, swl, swm, sws) are the same. 
