@@ -5,7 +5,7 @@ Content
 * [Mnemonics](https://github.com/Simonipsum/chora/wiki/Mnemonics)
 
 Examples of Instructions
-* [Binary Arithmetics]()
+* [Binary Arithmetics](https://github.com/Simonipsum/chora/wiki/Binary-Arithmetics)
 * [Compare]()
 * [Control Flow]()
 * [Load Typed]()
