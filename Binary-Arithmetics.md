@@ -1,7 +1,7 @@
 Table of instruction example of all Binary Arithmetics instructions. 
 
 /***
-\begin{table}
+\begin{table}[]
     \begin{tabular}{p{2.2cm}p{4cm}p{7.3cm}}
     \hline
     % should "type" be removed? (just the header label)
