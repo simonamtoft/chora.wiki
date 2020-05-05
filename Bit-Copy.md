@@ -1,0 +1,3 @@
+There is a single Bit Copy instruction. Below is an example of its usage:
+
+bcopy ... 
