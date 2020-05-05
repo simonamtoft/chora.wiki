@@ -1,3 +1,4 @@
+Table showcasing an example of each Compare instruction. Note the entire instruction should be on 1 line 
 | __Example__ | __Explanation__ |
 |-------------|-----------------|
 | cmpeq p1 = r15, r12   | If r15 = 12, then p1 is set to true (1), otherwise false (0) |
