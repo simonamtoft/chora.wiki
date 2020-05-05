@@ -1,4 +1,4 @@
-Table of instruction example of all Binary Arithmetics instructions. 
+Table showcasing an example of each Binary Arithmetics instruction.
 
 | __Example__ | __Explanation__ |
 |-------------|-----------------|
